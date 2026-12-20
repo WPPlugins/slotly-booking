@@ -1,0 +1,25 @@
+{
+  "type": "fitness",
+  "name": "Personal trainer or fitness coach",
+  "categories": [
+    { "slug": "getting-started", "name": "Getting started" },
+    { "slug": "personal-training", "name": "Personal training" },
+    { "slug": "nutrition", "name": "Nutrition" }
+  ],
+  "services": [
+    { "category": "getting-started", "slug": "free-consultation", "name": "Free consultation", "duration": 30, "price_pence": 0, "pay_mode": "in_clinic", "description": "Meet your trainer, talk through your goals and see the studio." },
+    { "category": "getting-started", "slug": "fitness-assessment", "name": "Fitness assessment", "duration": 45, "price_pence": 3500, "description": "Strength, mobility and fitness checks, with a plan to follow." },
+    { "category": "personal-training", "slug": "personal-training-60", "name": "Personal training, 60 minutes", "duration": 60, "price_pence": 5000 },
+    { "category": "personal-training", "slug": "personal-training-30", "name": "Personal training, 30 minutes", "duration": 30, "price_pence": 3000 },
+    { "category": "personal-training", "slug": "online-coaching-session", "name": "Online coaching session", "duration": 45, "price_pence": 4000, "description": "A coached session by video call. We send the link before your session." },
+    { "category": "nutrition", "slug": "nutrition-consultation", "name": "Nutrition consultation", "duration": 45, "price_pence": 4500 }
+  ],
+  "fields": [
+    { "slug": "main-goal", "label": "What is your main goal?", "type": "select", "required": true, "options": ["Lose weight", "Build strength", "Get fitter", "Train for an event", "Come back from an injury", "Something else"], "services": "all" },
+    { "slug": "doctor-advice", "label": "Has a doctor ever told you to only do exercise they recommend?", "type": "radio", "required": true, "options": ["No", "Yes"], "help": "If yes, please check with your doctor before your first session.", "services": ["free-consultation", "fitness-assessment", "personal-training-60", "personal-training-30", "online-coaching-session"] },
+    { "slug": "injuries", "label": "Any injuries or health conditions your trainer should know about?", "type": "text", "required": false, "services": "all" }
+  ],
+  "addons": [
+    { "slug": "body-composition-scan", "name": "Add a body composition scan", "description": "Body fat, muscle and water readings to track your progress.", "price_pence": 1500, "pay_online": true, "services": ["fitness-assessment", "personal-training-60"] }
+  ]
+}

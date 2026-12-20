@@ -1,0 +1,33 @@
+{
+  "type": "dental",
+  "name": "Dental practice",
+  "categories": [
+    { "slug": "check-ups", "name": "Check-ups and hygiene" },
+    { "slug": "cosmetic-dentistry", "name": "Cosmetic dentistry" },
+    { "slug": "treatments", "name": "Treatments" },
+    { "slug": "emergency-dental", "name": "Emergency appointments" }
+  ],
+  "services": [
+    { "category": "check-ups", "slug": "new-patient-exam", "name": "New patient examination", "duration": 30, "price_pence": 6500, "description": "A full check of your teeth and gums, with a treatment plan if you need one." },
+    { "category": "check-ups", "slug": "routine-check-up", "name": "Routine check-up", "duration": 20, "price_pence": 4500 },
+    { "category": "check-ups", "slug": "hygienist-clean", "name": "Hygienist clean", "duration": 30, "price_pence": 6000 },
+    { "category": "check-ups", "slug": "child-check-up", "name": "Child check-up", "duration": 15, "price_pence": 3000 },
+    { "category": "cosmetic-dentistry", "slug": "teeth-whitening-consultation", "name": "Teeth whitening consultation", "duration": 20, "price_pence": 0, "pay_mode": "in_clinic" },
+    { "category": "cosmetic-dentistry", "slug": "teeth-whitening", "name": "Teeth whitening", "duration": 60, "price_pence": 35000, "pay_mode": "deposit", "deposit_pence": 5000 },
+    { "category": "cosmetic-dentistry", "slug": "clear-aligner-consultation", "name": "Clear aligner consultation", "duration": 30, "price_pence": 5000 },
+    { "category": "cosmetic-dentistry", "slug": "composite-bonding-consultation", "name": "Composite bonding consultation", "duration": 30, "price_pence": 5000 },
+    { "category": "treatments", "slug": "filling", "name": "Filling", "duration": 45, "price_pence": 12000, "pay_mode": "in_clinic" },
+    { "category": "treatments", "slug": "implant-consultation", "name": "Implant consultation", "duration": 45, "price_pence": 7500 },
+    { "category": "emergency-dental", "slug": "emergency-appointment", "name": "Emergency appointment", "duration": 30, "price_pence": 8500, "description": "For toothache, swelling, a broken tooth or a lost filling." }
+  ],
+  "fields": [
+    { "slug": "date-of-birth", "label": "Date of birth", "type": "date_of_birth", "required": true, "services": "all" },
+    { "slug": "registered-before", "label": "Have you been to us before?", "type": "radio", "required": true, "options": ["Yes", "No"], "services": "all" },
+    { "slug": "dental-anxiety", "label": "Do you feel nervous about dental visits?", "type": "radio", "required": false, "options": ["No", "A little", "Very"], "help": "We will take extra time to keep you comfortable.", "services": "all" },
+    { "slug": "pain-details", "label": "Where is the pain and how long have you had it?", "type": "text", "required": true, "services": ["emergency-appointment"] },
+    { "slug": "medical-history-notice", "label": "Please arrive 10 minutes early to fill in a short medical history form.", "type": "notice", "services": ["new-patient-exam", "child-check-up"] }
+  ],
+  "addons": [
+    { "slug": "hygienist-add-on", "name": "Add a hygienist clean", "description": "Done straight after your check-up.", "price_pence": 5500, "pay_online": true, "services": ["new-patient-exam", "routine-check-up"] }
+  ]
+}

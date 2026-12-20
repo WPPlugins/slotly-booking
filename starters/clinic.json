@@ -1,0 +1,30 @@
+{
+  "type": "clinic",
+  "name": "Private medical clinic",
+  "categories": [
+    { "slug": "gp-appointments", "name": "GP appointments" },
+    { "slug": "health-checks", "name": "Health checks" },
+    { "slug": "blood-tests", "name": "Blood tests" },
+    { "slug": "medicals-and-certificates", "name": "Medicals and certificates" }
+  ],
+  "services": [
+    { "category": "gp-appointments", "slug": "private-gp-15", "name": "Private GP appointment, 15 minutes", "duration": 15, "price_pence": 7900 },
+    { "category": "gp-appointments", "slug": "private-gp-30", "name": "Private GP appointment, 30 minutes", "duration": 30, "price_pence": 12900 },
+    { "category": "gp-appointments", "slug": "video-gp", "name": "Video GP appointment", "duration": 15, "price_pence": 5900 },
+    { "category": "health-checks", "slug": "general-health-check", "name": "General health check", "duration": 45, "price_pence": 19900 },
+    { "category": "health-checks", "slug": "ecg", "name": "ECG heart test", "duration": 20, "price_pence": 7500 },
+    { "category": "blood-tests", "slug": "blood-test-appointment", "name": "Blood test appointment", "duration": 15, "price_pence": 3500, "description": "The sample is taken here. Lab fees depend on the tests you choose." },
+    { "category": "blood-tests", "slug": "full-blood-count", "name": "Full blood count", "duration": 15, "price_pence": 4900 },
+    { "category": "medicals-and-certificates", "slug": "fit-note", "name": "Fit note", "duration": 15, "price_pence": 4500 },
+    { "category": "medicals-and-certificates", "slug": "pre-employment-medical", "name": "Pre-employment medical", "duration": 30, "price_pence": 8500 }
+  ],
+  "fields": [
+    { "slug": "date-of-birth", "label": "Date of birth", "type": "date_of_birth", "required": true, "services": "all" },
+    { "slug": "reason-for-visit", "label": "What would you like help with?", "type": "text", "required": false, "help": "Only share what you are comfortable with. The doctor will ask the rest.", "services": ["private-gp-15", "private-gp-30", "video-gp"] },
+    { "slug": "fasting-notice", "label": "Some blood tests need you to fast. We will tell you in your confirmation email if yours does.", "type": "notice", "services": ["blood-test-appointment", "full-blood-count", "general-health-check"] },
+    { "slug": "bring-photo-id", "label": "Please bring photo ID to your appointment.", "type": "notice", "services": ["pre-employment-medical", "fit-note"] }
+  ],
+  "addons": [
+    { "slug": "printed-report", "name": "Printed copy of your report", "description": "Posted to you within 5 working days.", "price_pence": 1000, "pay_online": true, "services": ["general-health-check", "pre-employment-medical"] }
+  ]
+}

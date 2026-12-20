@@ -1,0 +1,34 @@
+{
+  "type": "salon",
+  "name": "Hair and beauty salon",
+  "categories": [
+    { "slug": "consultations", "name": "Consultations" },
+    { "slug": "cuts-and-styling", "name": "Cuts and styling" },
+    { "slug": "colour", "name": "Colour" },
+    { "slug": "barbering", "name": "Barbering" },
+    { "slug": "nails", "name": "Nails" }
+  ],
+  "services": [
+    { "category": "consultations", "slug": "colour-consultation", "name": "Colour consultation and skin test", "duration": 15, "price_pence": 0, "pay_mode": "in_clinic", "description": "Talk through the look you want. We do the skin test you need at least 48 hours before any colour." },
+    { "category": "cuts-and-styling", "slug": "cut-and-blow-dry", "name": "Cut and blow-dry", "duration": 60, "price_pence": 5500, "description": "Wash, cut and finish with a blow-dry." },
+    { "category": "cuts-and-styling", "slug": "blow-dry", "name": "Wash and blow-dry", "duration": 45, "price_pence": 3200 },
+    { "category": "cuts-and-styling", "slug": "dry-trim", "name": "Dry trim", "duration": 30, "price_pence": 2800 },
+    { "category": "colour", "slug": "root-colour", "name": "Root colour", "duration": 90, "price_pence": 6500, "pay_mode": "deposit", "deposit_pence": 2000, "needs": { "service": "colour-consultation", "months": 6, "hours": 48 } },
+    { "category": "colour", "slug": "full-head-highlights", "name": "Full head highlights", "duration": 150, "price_pence": 13000, "pay_mode": "deposit", "deposit_pence": 3000, "needs": { "service": "colour-consultation", "months": 6, "hours": 48 } },
+    { "category": "colour", "slug": "balayage", "name": "Balayage", "duration": 180, "price_pence": 16000, "pay_mode": "deposit", "deposit_pence": 4000, "description": "Hand-painted colour for a soft, natural finish. Includes a toner and blow-dry.", "needs": { "service": "colour-consultation", "months": 6, "hours": 48 } },
+    { "category": "barbering", "slug": "mens-cut", "name": "Men's cut", "duration": 30, "price_pence": 2500 },
+    { "category": "barbering", "slug": "skin-fade", "name": "Skin fade", "duration": 45, "price_pence": 3000 },
+    { "category": "barbering", "slug": "beard-trim", "name": "Beard trim and shape", "duration": 15, "price_pence": 1500 },
+    { "category": "nails", "slug": "gel-manicure", "name": "Gel manicure", "duration": 45, "price_pence": 3000 },
+    { "category": "nails", "slug": "gel-pedicure", "name": "Gel pedicure", "duration": 60, "price_pence": 3800 },
+    { "category": "nails", "slug": "acrylic-full-set", "name": "Acrylic full set", "duration": 75, "price_pence": 4000 }
+  ],
+  "fields": [
+    { "slug": "visited-before", "label": "Have you been to us before?", "type": "radio", "required": true, "options": ["Yes", "No"], "services": "all" },
+    { "slug": "hair-length", "label": "How long is your hair?", "type": "radio", "required": true, "options": ["Short", "Shoulder length", "Long"], "services": ["cut-and-blow-dry", "blow-dry", "root-colour", "full-head-highlights", "balayage"] }
+  ],
+  "addons": [
+    { "slug": "deep-conditioning", "name": "Add a deep conditioning treatment", "description": "Repairs and softens, done at the basin.", "price_pence": 1500, "pay_online": true, "services": ["cut-and-blow-dry", "blow-dry", "root-colour", "full-head-highlights", "balayage"] },
+    { "slug": "nail-art", "name": "Add nail art", "description": "Simple designs on two nails per hand.", "price_pence": 500, "pay_online": true, "services": ["gel-manicure", "gel-pedicure", "acrylic-full-set"] }
+  ]
+}

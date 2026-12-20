@@ -1,0 +1,31 @@
+{
+  "type": "medspa",
+  "name": "Med spa or aesthetics clinic",
+  "categories": [
+    { "slug": "injectables", "name": "Injectables" },
+    { "slug": "skin-treatments", "name": "Skin treatments" },
+    { "slug": "laser-and-body", "name": "Laser and body" },
+    { "slug": "consultations", "name": "Consultations" }
+  ],
+  "services": [
+    { "category": "consultations", "slug": "aesthetics-consultation", "name": "Aesthetics consultation", "duration": 30, "price_pence": 0, "pay_mode": "in_clinic", "description": "Talk through your goals and get a personal treatment plan." },
+    { "category": "injectables", "slug": "anti-wrinkle-one-area", "name": "Anti-wrinkle injections, one area", "duration": 30, "price_pence": 18000, "pay_mode": "deposit", "deposit_pence": 5000 },
+    { "category": "injectables", "slug": "anti-wrinkle-three-areas", "name": "Anti-wrinkle injections, three areas", "duration": 45, "price_pence": 30000, "pay_mode": "deposit", "deposit_pence": 5000 },
+    { "category": "injectables", "slug": "lip-filler", "name": "Lip filler", "duration": 45, "price_pence": 25000, "pay_mode": "deposit", "deposit_pence": 5000 },
+    { "category": "injectables", "slug": "skin-booster", "name": "Skin booster", "duration": 45, "price_pence": 22000, "pay_mode": "deposit", "deposit_pence": 5000 },
+    { "category": "skin-treatments", "slug": "hydrafacial", "name": "HydraFacial", "duration": 60, "price_pence": 14000 },
+    { "category": "skin-treatments", "slug": "chemical-peel", "name": "Chemical peel", "duration": 45, "price_pence": 9500 },
+    { "category": "skin-treatments", "slug": "microneedling", "name": "Microneedling", "duration": 60, "price_pence": 18000 },
+    { "category": "laser-and-body", "slug": "laser-hair-removal-patch-test", "name": "Laser hair removal patch test", "duration": 15, "price_pence": 0, "pay_mode": "in_clinic" },
+    { "category": "laser-and-body", "slug": "laser-hair-removal-small-area", "name": "Laser hair removal, small area", "duration": 30, "price_pence": 6000 }
+  ],
+  "fields": [
+    { "slug": "date-of-birth", "label": "Date of birth", "type": "date_of_birth", "required": true, "services": "all" },
+    { "slug": "had-treatment-before", "label": "Have you had this treatment before?", "type": "radio", "required": true, "options": ["Yes", "No"], "services": "all" },
+    { "slug": "pregnant-or-breastfeeding", "label": "Are you pregnant or breastfeeding?", "type": "radio", "required": true, "options": ["No", "Yes"], "help": "Some treatments are not suitable while pregnant or breastfeeding.", "services": ["anti-wrinkle-one-area", "anti-wrinkle-three-areas", "lip-filler", "skin-booster", "chemical-peel", "microneedling", "laser-hair-removal-small-area"] },
+    { "slug": "over-18-consent", "label": "I confirm I am 18 or over", "type": "checkbox", "required": true, "services": ["anti-wrinkle-one-area", "anti-wrinkle-three-areas", "lip-filler", "skin-booster"] }
+  ],
+  "addons": [
+    { "slug": "led-light-therapy", "name": "Add LED light therapy", "description": "Calms the skin after your treatment.", "price_pence": 3500, "pay_online": true, "services": ["hydrafacial", "chemical-peel", "microneedling"] }
+  ]
+}

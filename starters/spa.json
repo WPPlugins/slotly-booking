@@ -1,0 +1,29 @@
+{
+  "type": "spa",
+  "name": "Spa or massage",
+  "categories": [
+    { "slug": "massage", "name": "Massage" },
+    { "slug": "facials", "name": "Facials" },
+    { "slug": "body-treatments", "name": "Body treatments" }
+  ],
+  "services": [
+    { "category": "massage", "slug": "swedish-massage", "name": "Swedish massage", "duration": 60, "price_pence": 6500, "description": "A relaxing full body massage with long, flowing strokes." },
+    { "category": "massage", "slug": "deep-tissue-massage", "name": "Deep tissue massage", "duration": 60, "price_pence": 7500, "description": "Firm pressure to ease tight muscles and knots." },
+    { "category": "massage", "slug": "back-neck-shoulder-massage", "name": "Back, neck and shoulder massage", "duration": 30, "price_pence": 4200 },
+    { "category": "massage", "slug": "hot-stone-massage", "name": "Hot stone massage", "duration": 75, "price_pence": 8500, "pay_mode": "deposit", "deposit_pence": 2000 },
+    { "category": "massage", "slug": "pregnancy-massage", "name": "Pregnancy massage", "duration": 60, "price_pence": 7000, "description": "For guests past their first 12 weeks, lying on your side with full support." },
+    { "category": "facials", "slug": "signature-facial", "name": "Signature facial", "duration": 60, "price_pence": 7000 },
+    { "category": "facials", "slug": "express-facial", "name": "Express facial", "duration": 30, "price_pence": 4000 },
+    { "category": "body-treatments", "slug": "body-scrub", "name": "Full body scrub", "duration": 45, "price_pence": 5500 },
+    { "category": "body-treatments", "slug": "spa-ritual", "name": "Two-hour spa ritual", "duration": 120, "price_pence": 14500, "pay_mode": "deposit", "deposit_pence": 4000, "description": "Body scrub, full body massage and a facial, one after the other." }
+  ],
+  "fields": [
+    { "slug": "health-conditions", "label": "Any injuries, health conditions or allergies we should know about?", "type": "text", "required": false, "services": "all" },
+    { "slug": "pregnant", "label": "Are you pregnant?", "type": "radio", "required": true, "options": ["No", "Yes"], "help": "If you are, we will suggest a pregnancy massage instead.", "services": ["swedish-massage", "deep-tissue-massage", "hot-stone-massage", "body-scrub", "spa-ritual"] },
+    { "slug": "arrive-early-notice", "label": "Please arrive 15 minutes early to settle in and fill in a short health form.", "type": "notice", "services": "all" }
+  ],
+  "addons": [
+    { "slug": "aromatherapy-oils", "name": "Add aromatherapy oils", "description": "Choose a blend to relax or to energise.", "price_pence": 1000, "pay_online": true, "services": ["swedish-massage", "deep-tissue-massage", "back-neck-shoulder-massage", "hot-stone-massage"] },
+    { "slug": "scalp-massage", "name": "Add a scalp massage", "description": "Ten extra minutes at the end of your treatment.", "price_pence": 1500, "pay_online": true, "services": ["swedish-massage", "signature-facial", "express-facial"] }
+  ]
+}

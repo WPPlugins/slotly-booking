@@ -1,0 +1,30 @@
+{
+  "type": "photography",
+  "name": "Photographer or photo studio",
+  "categories": [
+    { "slug": "consultations", "name": "Consultations" },
+    { "slug": "portraits", "name": "Portraits" },
+    { "slug": "family-and-newborn", "name": "Family and newborn" },
+    { "slug": "business", "name": "Business" }
+  ],
+  "services": [
+    { "category": "consultations", "slug": "wedding-consultation", "name": "Wedding consultation", "duration": 30, "price_pence": 0, "pay_mode": "in_clinic", "description": "Meet your photographer, see full galleries and talk through your day." },
+    { "category": "portraits", "slug": "portrait-session", "name": "Portrait session", "duration": 60, "price_pence": 15000, "pay_mode": "deposit", "deposit_pence": 5000, "description": "An hour in the studio with ten edited images." },
+    { "category": "portraits", "slug": "pet-portrait-session", "name": "Pet portrait session", "duration": 60, "price_pence": 12500, "pay_mode": "deposit", "deposit_pence": 3000 },
+    { "category": "family-and-newborn", "slug": "family-session", "name": "Family portrait session", "duration": 60, "price_pence": 17500, "pay_mode": "deposit", "deposit_pence": 5000 },
+    { "category": "family-and-newborn", "slug": "maternity-session", "name": "Maternity session", "duration": 90, "price_pence": 17500, "pay_mode": "deposit", "deposit_pence": 5000 },
+    { "category": "family-and-newborn", "slug": "newborn-session", "name": "Newborn session", "duration": 180, "price_pence": 25000, "pay_mode": "deposit", "deposit_pence": 7500, "description": "A calm, unhurried session with time for feeds and settling." },
+    { "category": "business", "slug": "professional-headshot", "name": "Professional headshot", "duration": 30, "price_pence": 9500, "description": "For LinkedIn, websites and press. Two edited images included." },
+    { "category": "business", "slug": "product-photography-half-day", "name": "Product photography, half day", "duration": 240, "price_pence": 45000, "pay_mode": "deposit", "deposit_pence": 10000 }
+  ],
+  "fields": [
+    { "slug": "people-in-photos", "label": "How many people will be in the photos?", "type": "select", "required": true, "options": ["1", "2", "3 or 4", "5 or more"], "services": ["portrait-session", "family-session", "maternity-session", "professional-headshot"] },
+    { "slug": "baby-due-or-born", "label": "Your baby's due date or date of birth", "type": "text", "required": true, "help": "Newborn sessions work best in the first two weeks. We will move your date if your baby comes early or late.", "services": ["newborn-session"] },
+    { "slug": "wedding-date-venue", "label": "Wedding date and venue", "type": "text", "required": true, "services": ["wedding-consultation"] },
+    { "slug": "shoot-ideas", "label": "Anything you would like us to know about the shoot?", "type": "text", "required": false, "services": "all" }
+  ],
+  "addons": [
+    { "slug": "extra-edited-images", "name": "Add five extra edited images", "description": "Chosen by you from the gallery.", "price_pence": 5000, "pay_online": true, "services": ["portrait-session", "pet-portrait-session", "family-session", "maternity-session", "newborn-session", "professional-headshot"] },
+    { "slug": "fine-art-print", "name": "Add a mounted 10 by 8 inch print", "description": "Printed on archival paper, ready to frame.", "price_pence": 4500, "pay_online": true, "services": ["portrait-session", "pet-portrait-session", "family-session", "maternity-session", "newborn-session"] }
+  ]
+}

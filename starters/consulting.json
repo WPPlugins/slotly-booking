@@ -1,0 +1,27 @@
+{
+  "type": "consulting",
+  "name": "Consultant or adviser",
+  "categories": [
+    { "slug": "first-steps", "name": "First steps" },
+    { "slug": "accounts-and-tax", "name": "Accounts and tax" },
+    { "slug": "legal-advice", "name": "Legal advice" },
+    { "slug": "financial-planning", "name": "Financial planning" },
+    { "slug": "business-coaching", "name": "Business coaching" }
+  ],
+  "services": [
+    { "category": "first-steps", "slug": "free-introductory-call", "name": "Free 15 minute call", "duration": 15, "price_pence": 0, "pay_mode": "in_clinic", "description": "A short phone call to see how we can help." },
+    { "category": "first-steps", "slug": "initial-consultation", "name": "Initial consultation", "duration": 60, "price_pence": 15000, "description": "A full hour with a consultant, with clear next steps at the end." },
+    { "category": "accounts-and-tax", "slug": "self-assessment-meeting", "name": "Self Assessment tax return meeting", "duration": 45, "price_pence": 9500 },
+    { "category": "accounts-and-tax", "slug": "business-accounts-review", "name": "Small business accounts review", "duration": 60, "price_pence": 12000 },
+    { "category": "legal-advice", "slug": "fixed-fee-legal-consultation", "name": "Fixed fee legal consultation", "duration": 30, "price_pence": 9000 },
+    { "category": "legal-advice", "slug": "wills-consultation", "name": "Wills and lasting power of attorney consultation", "duration": 45, "price_pence": 0, "pay_mode": "in_clinic" },
+    { "category": "financial-planning", "slug": "financial-review", "name": "Financial planning review", "duration": 60, "price_pence": 0, "pay_mode": "in_clinic", "description": "Pensions, savings and protection. The first meeting is free." },
+    { "category": "business-coaching", "slug": "business-coaching-session", "name": "Business coaching session", "duration": 60, "price_pence": 15000, "pay_mode": "deposit", "deposit_pence": 5000 }
+  ],
+  "fields": [
+    { "slug": "discuss", "label": "What would you like to talk about?", "type": "text", "required": true, "services": "all" },
+    { "slug": "company-name", "label": "Company name, if you are booking for a business", "type": "text", "required": false, "services": ["initial-consultation", "business-accounts-review", "business-coaching-session"] },
+    { "slug": "documents-notice", "label": "Please bring any letters or documents about your question, or email them to us before the meeting.", "type": "notice", "services": ["initial-consultation", "self-assessment-meeting", "business-accounts-review", "fixed-fee-legal-consultation", "wills-consultation", "financial-review"] }
+  ],
+  "addons": []
+}

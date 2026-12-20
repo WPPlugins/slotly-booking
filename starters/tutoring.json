@@ -1,0 +1,27 @@
+{
+  "type": "tutoring",
+  "name": "Tutor or tutoring centre",
+  "categories": [
+    { "slug": "trial-lessons", "name": "Trial lessons" },
+    { "slug": "maths", "name": "Maths" },
+    { "slug": "english", "name": "English" },
+    { "slug": "science", "name": "Science" },
+    { "slug": "entrance-exams", "name": "Entrance exams" }
+  ],
+  "services": [
+    { "category": "trial-lessons", "slug": "free-trial-lesson", "name": "Free trial lesson", "duration": 30, "price_pence": 0, "pay_mode": "in_clinic", "description": "Meet the tutor, find the gaps and agree a plan." },
+    { "category": "maths", "slug": "maths-primary", "name": "Maths, primary school", "duration": 60, "price_pence": 3500 },
+    { "category": "maths", "slug": "maths-gcse", "name": "Maths, GCSE", "duration": 60, "price_pence": 4500 },
+    { "category": "maths", "slug": "maths-a-level", "name": "Maths, A level", "duration": 60, "price_pence": 5500 },
+    { "category": "english", "slug": "english-gcse", "name": "English, GCSE", "duration": 60, "price_pence": 4500 },
+    { "category": "science", "slug": "science-gcse", "name": "Science, GCSE", "duration": 60, "price_pence": 4500, "description": "Biology, chemistry or physics. Tell us which when you book." },
+    { "category": "entrance-exams", "slug": "eleven-plus", "name": "11 plus preparation", "duration": 60, "price_pence": 4500 }
+  ],
+  "fields": [
+    { "slug": "school-year", "label": "Which school year is the student in?", "type": "select", "required": true, "options": ["Year 1 to 4", "Year 5", "Year 6", "Year 7 to 9", "Year 10", "Year 11", "Year 12", "Year 13", "Adult learner"], "services": "all" },
+    { "slug": "exam-board", "label": "Exam board, if you know it", "type": "text", "required": false, "services": ["maths-gcse", "maths-a-level", "english-gcse", "science-gcse"] },
+    { "slug": "help-with", "label": "What would you like help with?", "type": "text", "required": false, "services": "all" },
+    { "slug": "parent-notice", "label": "If the student is under 18, a parent or guardian should make the booking.", "type": "notice", "services": "all" }
+  ],
+  "addons": []
+}

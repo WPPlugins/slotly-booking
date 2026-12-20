@@ -1,0 +1,25 @@
+{
+  "type": "physio",
+  "name": "Physiotherapy or chiropractic clinic",
+  "categories": [
+    { "slug": "physiotherapy", "name": "Physiotherapy" },
+    { "slug": "sports-massage", "name": "Sports massage" },
+    { "slug": "spine-and-posture", "name": "Spine and posture" }
+  ],
+  "services": [
+    { "category": "physiotherapy", "slug": "physio-first-assessment", "name": "First assessment", "duration": 45, "price_pence": 6500, "description": "We find the cause of the problem and start your treatment plan." },
+    { "category": "physiotherapy", "slug": "physio-follow-up", "name": "Follow-up session", "duration": 30, "price_pence": 5000 },
+    { "category": "physiotherapy", "slug": "video-physio", "name": "Video consultation", "duration": 30, "price_pence": 4500 },
+    { "category": "sports-massage", "slug": "sports-massage-30", "name": "Sports massage, 30 minutes", "duration": 30, "price_pence": 4000 },
+    { "category": "sports-massage", "slug": "sports-massage-60", "name": "Sports massage, 60 minutes", "duration": 60, "price_pence": 6500 },
+    { "category": "spine-and-posture", "slug": "spine-assessment", "name": "Back and neck assessment", "duration": 45, "price_pence": 6500 },
+    { "category": "spine-and-posture", "slug": "spine-follow-up", "name": "Back and neck follow-up", "duration": 30, "price_pence": 4500 }
+  ],
+  "fields": [
+    { "slug": "date-of-birth", "label": "Date of birth", "type": "date_of_birth", "required": true, "services": "all" },
+    { "slug": "problem-area", "label": "Which area is the problem?", "type": "select", "required": true, "options": ["Back", "Neck", "Shoulder", "Knee", "Hip", "Ankle or foot", "Other"], "services": ["physio-first-assessment", "video-physio", "spine-assessment"] },
+    { "slug": "how-long", "label": "How long have you had it?", "type": "radio", "required": false, "options": ["Less than 6 weeks", "6 weeks to 3 months", "Over 3 months"], "services": ["physio-first-assessment", "spine-assessment"] },
+    { "slug": "what-to-wear", "label": "Please wear loose clothing so we can see and treat the area.", "type": "notice", "services": "all" }
+  ],
+  "addons": []
+}

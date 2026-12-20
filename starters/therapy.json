@@ -1,0 +1,23 @@
+{
+  "type": "therapy",
+  "name": "Therapy or counselling practice",
+  "categories": [
+    { "slug": "counselling", "name": "Counselling" },
+    { "slug": "therapy-sessions", "name": "Therapy" },
+    { "slug": "couples-and-family", "name": "Couples and family" }
+  ],
+  "services": [
+    { "category": "counselling", "slug": "free-introductory-call", "name": "Free introductory call", "duration": 15, "price_pence": 0, "pay_mode": "in_clinic", "description": "A short call to see if we are the right fit for you." },
+    { "category": "counselling", "slug": "counselling-session", "name": "Counselling session", "duration": 50, "price_pence": 6000 },
+    { "category": "counselling", "slug": "online-counselling", "name": "Online counselling session", "duration": 50, "price_pence": 5500 },
+    { "category": "therapy-sessions", "slug": "cbt-session", "name": "CBT session", "duration": 50, "price_pence": 7000 },
+    { "category": "therapy-sessions", "slug": "first-assessment-therapy", "name": "First assessment", "duration": 60, "price_pence": 8000 },
+    { "category": "couples-and-family", "slug": "couples-session", "name": "Couples session", "duration": 75, "price_pence": 9500 }
+  ],
+  "fields": [
+    { "slug": "date-of-birth", "label": "Date of birth", "type": "date_of_birth", "required": true, "services": "all" },
+    { "slug": "contact-preference", "label": "How would you like us to contact you?", "type": "radio", "required": true, "options": ["Phone", "Email", "Text message"], "services": "all" },
+    { "slug": "crisis-notice", "label": "If you are in crisis or feel unsafe, call 999 or Samaritans on 116 123 now.", "type": "notice", "services": "all" }
+  ],
+  "addons": []
+}

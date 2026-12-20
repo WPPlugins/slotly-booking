@@ -1,0 +1,94 @@
+{
+  "business": {
+    "name": "",
+    "phone": "",
+    "email": "",
+    "timezone": "Europe/London",
+    "currency": "GBP",
+    "country": "GB"
+  },
+  "rules": {
+    "slot_step": 15,
+    "min_notice_minutes": 120,
+    "window_days": 28,
+    "cancel_notice_hours": 24,
+    "hold_minutes": 10
+  },
+  "branding": {
+    "brand": "#1F4FD8",
+    "brand_ink": "#FFFFFF",
+    "brand_dark": "#111827",
+    "accent": "#7C3AED",
+    "available": "#15803D",
+    "radius": 8,
+    "gradient": {
+      "enabled": false,
+      "angle": 135,
+      "stops": []
+    },
+    "font_heading": "",
+    "font_body": ""
+  },
+  "terminology": {
+    "type": "clinic"
+  },
+  "links": {
+    "terms_url": "",
+    "privacy_url": "",
+    "booking_url": ""
+  },
+  "auto_clinic": {
+    "params": [
+      "clinic",
+      "bdvb_loc"
+    ],
+    "keyword_params": [
+      "utm_term",
+      "keyword"
+    ],
+    "geo_params": [
+      "loc_physical_ms"
+    ],
+    "campaign_params": [
+      "utm_campaign",
+      "campaignid"
+    ],
+    "keywords": {},
+    "geo": {},
+    "campaigns": {},
+    "cookie_days": 30
+  },
+  "wording": {},
+  "recovery": {
+    "enabled": true,
+    "steps_minutes": [
+      120,
+      1440,
+      2880
+    ]
+  },
+  "embed": {
+    "rules": []
+  },
+  "maps": {
+    "api_key": "",
+    "map_id": "",
+    "form_map": true,
+    "form_search": true
+  },
+  "checkout": {
+    "full_choice": false,
+    "cash_codes": []
+  },
+  "tracking": {
+    "load_tags": "none",
+    "gtm_id": "",
+    "consent": "site",
+    "ga4_id": "",
+    "ga4_secret_enc": "",
+    "ads_conversion_id": "",
+    "ads_conversion_label": "",
+    "offline_conversion_name": "Booking attended"
+  },
+  "production_hosts": []
+}
